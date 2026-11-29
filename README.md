@@ -131,7 +131,7 @@ npm run deploy:gh
 ## 文章目录
 
 <!-- ARTICLES:BEGIN -->
-共 103 篇（中文 100 篇，English 3 篇）。
+共 104 篇（中文 101 篇，English 3 篇）。
 
 ### 中文
 
@@ -223,6 +223,15 @@ npm run deploy:gh
 - 2026-11-22 [Rust 的整数溢出：debug 会崩，release 为什么不会](https://daily.xplanc.org/zh/rust/Rust-的整数溢出：debug-会崩，release-为什么不会.md)
 - 2026-11-22 [Rust 智能指针实战：Rc、RefCell 与循环引用](https://daily.xplanc.org/zh/rust/Rust-智能指针实战：Rc、RefCell-与循环引用.md)
 
+#### 每周报告（6）
+
+- 2026-11-29 [本周整理：让 Git 钩子跟着仓库走](https://daily.xplanc.org/zh/每周报告/本周整理：让-Git-钩子跟着仓库走.md)
+- 2026-11-22 [本周记录：把 SSH 登录收紧了一圈](https://daily.xplanc.org/zh/每周报告/本周记录：把-SSH-登录收紧了一圈.md)
+- 2026-11-22 [本周迁移实录：把 pip 换成 uv](https://daily.xplanc.org/zh/每周报告/本周迁移实录：把-pip-换成-uv.md)
+- 2026-11-22 [本周清单：让终端活得久一点](https://daily.xplanc.org/zh/每周报告/本周清单：让终端活得久一点.md)
+- 2026-11-22 [本周实验：备份只有恢复过才算数](https://daily.xplanc.org/zh/每周报告/本周实验：备份只有恢复过才算数.md)
+- 2026-11-22 [本周折腾：监控装好了，告警却没响](https://daily.xplanc.org/zh/每周报告/本周折腾：监控装好了，告警却没响.md)
+
 #### pwsh（6）
 
 - 2026-11-29 [管道里的 break，为什么整个脚本都停了](https://daily.xplanc.org/zh/pwsh/管道里的-break，为什么整个脚本都停了.md)
@@ -231,14 +240,6 @@ npm run deploy:gh
 - 2026-11-22 [ConvertTo-Json 默认只转两层，剩下的去哪了](https://daily.xplanc.org/zh/pwsh/ConvertTo-Json-默认只转两层，剩下的去哪了.md)
 - 2026-11-22 [PowerShell 错误处理：try/catch 为什么抓不住你的错误](https://daily.xplanc.org/zh/pwsh/catch-为什么抓不住你的错误.md)
 - 2026-11-22 [PowerShell 没有“返回数组”这回事](https://daily.xplanc.org/zh/pwsh/PowerShell-没有“返回数组”这回事.md)
-
-#### 每周报告（5）
-
-- 2026-11-22 [本周记录：把 SSH 登录收紧了一圈](https://daily.xplanc.org/zh/每周报告/本周记录：把-SSH-登录收紧了一圈.md)
-- 2026-11-22 [本周迁移实录：把 pip 换成 uv](https://daily.xplanc.org/zh/每周报告/本周迁移实录：把-pip-换成-uv.md)
-- 2026-11-22 [本周清单：让终端活得久一点](https://daily.xplanc.org/zh/每周报告/本周清单：让终端活得久一点.md)
-- 2026-11-22 [本周实验：备份只有恢复过才算数](https://daily.xplanc.org/zh/每周报告/本周实验：备份只有恢复过才算数.md)
-- 2026-11-22 [本周折腾：监控装好了，告警却没响](https://daily.xplanc.org/zh/每周报告/本周折腾：监控装好了，告警却没响.md)
 
 #### qt（5）
 
