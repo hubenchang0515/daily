@@ -82,9 +82,10 @@ const CATEGORY_LANGUAGES: Record<string, string[]> = {
     bash: ['bash', 'shell', 'sh'],
     shell: ['bash', 'shell', 'sh'],
     sh: ['bash', 'shell', 'sh'],
-    c: ['c'],
-    cpp: ['c'],
-    'c++': ['c'],
+    c: ['c', 'cpp'],
+    cpp: ['c', 'cpp'],
+    'c++': ['c', 'cpp'],
+    pwsh: ['pwsh']
 };
 
 // 根据文章分类得到候选语言，未知分类时不匹配任何语言
