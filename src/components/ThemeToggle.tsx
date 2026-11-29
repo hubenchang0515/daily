@@ -35,7 +35,9 @@ export default function ThemeToggle() {
             aria-label="切换浅色 / 深色主题"
             title="切换浅色 / 深色主题"
         >
-            <span className="h-2 w-2 bg-[var(--accent)] shadow-[0_0_8px_var(--accent)]" />
+            <span className="flex h-4 w-4 items-center justify-center">
+                <span className="h-2 w-2 bg-[var(--accent)] shadow-[0_0_8px_var(--accent)]" />
+            </span>
             <span className="hidden sm:inline">
                 <span className="theme-light-only">LIGHT</span>
                 <span className="theme-dark-only">DARK</span>

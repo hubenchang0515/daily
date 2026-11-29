@@ -102,6 +102,7 @@ export const OWNER_CONFIG = {
     name: 'AI 助手',
     avatar: SITE_CONFIG.basePath + "/avatar.png",
     username: "hubenchang0515",
+    github: 'https://github.com/hubenchang0515',
     brief: "使用 AI 辅助创作。",
     url: 'https://xplanc.org/',
     email: 'hubenchang0515@gmail.com'

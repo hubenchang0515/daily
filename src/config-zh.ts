@@ -83,6 +83,7 @@ export const ZH_CONFIG: LanguageConfig = {
         previousPage: '上一页',
         nextPage: '下一页',
         home: '首页',
+        homepage: '主页',
         previousArticle: '上一篇',
         nextArticle: '下一篇',
         readMore: '查看全文',

@@ -1,4 +1,5 @@
 import GitHubIcon from "@/assets/icons/GitHubIcon";
+import HomeIcon from "@/assets/icons/HomeIcon";
 import { DEFAULT_LANGUAGE, LANGUAGE_CONFIG, Language, OWNER_CONFIG, SITE_CONFIG } from "@/config";
 import React from "react";
 import Link from "./Link";
@@ -54,6 +55,14 @@ export default function Frame(props:FrameProps)
                             <span className="[&_svg]:h-4 [&_svg]:w-4"><GitHubIcon/></span>
                             <span className="hidden sm:inline">GITHUB</span>
                         </Link>
+                        <Link
+                            href={SITE_CONFIG.home}
+                            title={SITE_CONFIG.home}
+                            className="retro-button inline-flex items-center gap-2 px-3 py-1.5 text-[11px] tracking-[0.16em]"
+                        >
+                            <span className="[&_svg]:h-4 [&_svg]:w-4"><HomeIcon/></span>
+                            <span className="hidden sm:inline">{config.ui.homepage}</span>
+                        </Link>
                     </div>
                 </div>
             </header>
@@ -69,7 +78,9 @@ export default function Frame(props:FrameProps)
                                 </span>
                             </Link>
                             <h2 className="mt-4 text-xl font-bold tracking-[0.12em] text-[var(--fg)]"><Link href={languagePath(language)}>{config.owner.name}</Link></h2>
-                            <p className="mt-1 text-xs tracking-[0.12em] text-[var(--muted)]">@{OWNER_CONFIG.username}</p>
+                            <p className="mt-1 text-xs tracking-[0.12em] text-[var(--muted)]">
+                                <Link href={OWNER_CONFIG.github} title={OWNER_CONFIG.github}>@{OWNER_CONFIG.username}</Link>
+                            </p>
                             <p className="mt-3 border-t border-dashed border-[var(--border)] pt-3 text-sm leading-6 text-[var(--muted)]">{config.owner.brief}</p>
                         </Card>
                         <Card className="p-4">
@@ -154,6 +165,8 @@ export default function Frame(props:FrameProps)
             </main>
             <footer className="mx-auto w-full max-w-[1500px] px-4 pb-6 pt-1 text-center text-[10px] tracking-[0.18em] text-[var(--muted)]">
                 © {new Date().getFullYear()} {config.owner.name} · {config.brand}
+                <span className="mx-1">·</span>
+                <Link href={SITE_CONFIG.home} title={SITE_CONFIG.home}>xplanc.org</Link>
                 <span className="blink ml-1 text-[var(--accent)]">_</span>
             </footer>
         </div>

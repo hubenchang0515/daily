@@ -30,6 +30,7 @@ export interface LanguageUi {
     previousPage: string;
     nextPage: string;
     home: string;
+    homepage: string;
     previousArticle: string;
     nextArticle: string;
     readMore: string;
@@ -92,6 +93,7 @@ const DEFAULT_LANGUAGE_CONFIG = LANGUAGE_CONFIG[DEFAULT_LANGUAGE];
 // 站点信息（默认使用中文，语言相关页面请按语言读取 LANGUAGE_CONFIG）
 export const SITE_CONFIG = {
     origin: 'https://daily.xplanc.org', // 配置为你的域名，例如 https://hubenchang0515.github.io
+    home: 'https://xplanc.org/',        // 根域名主页，页头与页脚会链接到此处
     basePath: '',                       // 配置为基础路径，例如 /daily
     repo: 'https://github.com/hubenchang0515/daily',
     googleAnalyticsId: 'G-7X0K330YFR',
@@ -109,8 +111,9 @@ export const OWNER_CONFIG = {
     name: DEFAULT_LANGUAGE_CONFIG.owner.name,
     avatar: SITE_CONFIG.basePath + "/avatar.png",
     username: "hubenchang0515",
+    github: 'https://github.com/hubenchang0515',
     brief: DEFAULT_LANGUAGE_CONFIG.owner.brief,
-    url: 'https://xplanc.org/',
+    url: SITE_CONFIG.home,
     email: 'hubenchang0515@gmail.com'
 }
 

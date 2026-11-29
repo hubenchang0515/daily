@@ -83,6 +83,7 @@ export const EN_CONFIG: LanguageConfig = {
         previousPage: 'Previous',
         nextPage: 'Next',
         home: 'Home',
+        homepage: 'Home',
         previousArticle: 'Previous',
         nextArticle: 'Next',
         readMore: 'Read more',
