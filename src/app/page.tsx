@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Card from "@/components/Card";
 import Link from "@/components/Link";
 import { LANGUAGES, LANGUAGE_CONFIG, SITE_CONFIG } from "@/config";
-import { absoluteUrl, languagePath } from "@/utils/seo";
+import { absoluteUrl, languagePath, shareImage } from "@/utils/seo";
 
 export const metadata: Metadata = {
     title: { absolute: SITE_CONFIG.title },
@@ -20,6 +20,7 @@ export const metadata: Metadata = {
         siteName: SITE_CONFIG.brand,
         title: SITE_CONFIG.title,
         description: SITE_CONFIG.description,
+        images: [shareImage(SITE_CONFIG.title)],
     },
 };
 

@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { GoogleAnalytics } from "@next/third-parties/google";
 import { LANGUAGES, LANGUAGE_CONFIG, OWNER_CONFIG, SITE_CONFIG } from "@/config";
-import { absoluteUrl } from "@/utils/seo";
+import { absoluteUrl, shareImage } from "@/utils/seo";
 import NavigationHint from "@/components/NavigationHint";
 
 export const metadata: Metadata = {
@@ -32,11 +32,13 @@ export const metadata: Metadata = {
     siteName: SITE_CONFIG.brand,
     title: SITE_CONFIG.title,
     description: SITE_CONFIG.description,
+    images: [shareImage(SITE_CONFIG.title)],
   },
   twitter: {
     card: "summary",
     title: SITE_CONFIG.title,
     description: SITE_CONFIG.description,
+    images: [shareImage(SITE_CONFIG.title).url],
   },
   robots: {
     index: true,

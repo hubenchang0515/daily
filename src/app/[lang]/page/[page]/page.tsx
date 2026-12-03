@@ -6,7 +6,7 @@ import Pagination from "@/components/Pagination";
 import Redirect from "@/components/Redirect";
 import { DEFAULT_LANGUAGE, DOCUMENT_CONFIG, isLanguage, LANGUAGES, LANGUAGE_CONFIG } from "@/config";
 import { categories as getGategories } from "@/utils/document";
-import { absoluteUrl, categoryPath, decodePathSegment, languagePath } from "@/utils/seo";
+import { absoluteUrl, categoryPath, decodePathSegment, languagePath, shareImage } from "@/utils/seo";
 
 export interface PageParams {
     lang:string;        // 语言：zh / en
@@ -37,11 +37,13 @@ export async function generateMetadata({params}:{params:Promise<PageParams>}): P
             siteName: config.brand,
             title,
             description,
+            images: [shareImage(title)],
         },
         twitter: {
             card: 'summary',
             title,
             description,
+            images: [shareImage(title).url],
         },
     };
 }

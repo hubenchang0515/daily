@@ -12,7 +12,7 @@ import { isLanguage, LANGUAGES, LANGUAGE_CONFIG, OWNER_CONFIG } from "@/config";
 import { categories as getGategories, content, state } from "@/utils/document";
 import { markdownForRepost } from "@/utils/repost";
 import { originalLink, originalLinkBlock, stripOriginalLink } from "@/utils/markdown";
-import { absoluteUrl, articlePath, categoryPath, decodePathSegment, documentSourceUrl, languagePath, markdownDescription, markdownTitle, readableUrl } from "@/utils/seo";
+import { absoluteUrl, articlePath, categoryPath, decodePathSegment, documentSourceUrl, languagePath, markdownDescription, markdownTitle, readableUrl, shareImage } from "@/utils/seo";
 
 export interface PageParams {
     lang:string;        // 语言：zh / en
@@ -52,11 +52,13 @@ export async function generateMetadata({params}:{params:Promise<PageParams>}): P
             authors: [config.owner.name],
             section: category,
             tags: [category],
+            images: [shareImage(title)],
         },
         twitter: {
             card: 'summary',
             title,
             description,
+            images: [shareImage(title).url],
         },
     };
 }

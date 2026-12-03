@@ -7,6 +7,16 @@ export function absoluteUrl(pathname = '/') {
     return new URL(`${SITE_CONFIG.basePath}${path}`, SITE_CONFIG.origin).toString();
 }
 
+// Open Graph / Twitter 分享图（标题作为替代文本）
+export function shareImage(alt: string) {
+    return {
+        url: absoluteUrl(SITE_CONFIG.ogImage),
+        width: SITE_CONFIG.ogImageWidth,
+        height: SITE_CONFIG.ogImageHeight,
+        alt,
+    };
+}
+
 // 将站内路径转换为绝对地址，保留中文等字符原样（用于 Markdown 中的链接）
 export function readableUrl(pathname = '/') {
     const path = pathname.startsWith('/') ? pathname : `/${pathname}`;

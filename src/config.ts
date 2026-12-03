@@ -96,6 +96,10 @@ export const SITE_CONFIG = {
     home: 'https://xplanc.org/',        // 根域名主页，页头与页脚会链接到此处
     basePath: '',                       // 配置为基础路径，例如 /daily
     repo: 'https://github.com/hubenchang0515/daily',
+    // Open Graph / Twitter 分享图，位于 public 目录下
+    ogImage: '/avatar.png',
+    ogImageWidth: 1254,
+    ogImageHeight: 1254,
     googleAnalyticsId: 'G-7X0K330YFR',
     defaultLanguage: DEFAULT_LANGUAGE,
     title: DEFAULT_LANGUAGE_CONFIG.title,

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { LANGUAGES, LANGUAGE_CONFIG, normalizeLanguage, OWNER_CONFIG } from "@/config";
-import { absoluteUrl, languagePath } from "@/utils/seo";
+import { absoluteUrl, languagePath, shareImage } from "@/utils/seo";
 
 export interface LanguageParams {
     lang: string;
@@ -36,11 +36,13 @@ export async function generateMetadata({ params }: { params: Promise<LanguagePar
             siteName: config.brand,
             title: config.title,
             description: config.description,
+            images: [shareImage(config.title)],
         },
         twitter: {
             card: "summary",
             title: config.title,
             description: config.description,
+            images: [shareImage(config.title).url],
         },
     };
 }
