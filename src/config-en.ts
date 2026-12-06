@@ -59,16 +59,18 @@ export const EN_CONFIG: LanguageConfig = {
             url: 'https://pdf-shelf.pages.dev/',
         },
     ],
-    ads: [
-        {
-            image: '/ads/tx_240_400_en.png',
-            url: 'https://curl.qcloud.com/Gl0vB4Ag',
-        },
-        {
-            image: '/ads/ali_240_400_en.png',
-            url: 'https://www.aliyun.com/minisite/goods?userCode=gtmsv57a',
-        },
-    ],
+    ads: {
+        right: [
+            {
+                image: '/ads/tx_240_400_en.png',
+                url: 'https://curl.qcloud.com/Gl0vB4Ag',
+            },
+            {
+                image: '/ads/ali_240_400_en.png',
+                url: 'https://www.aliyun.com/minisite/goods?userCode=gtmsv57a',
+            },
+        ],
+    },
     ui: {
         latest: 'Latest Articles',
         latestPage: (page) => `Latest Articles - Page ${page}`,

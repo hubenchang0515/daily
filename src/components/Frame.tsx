@@ -69,7 +69,6 @@ export default function Frame(props:FrameProps)
             <main className="mx-auto flex w-full max-w-[1500px] flex-col gap-3 p-3 sm:gap-4 sm:p-4 md:flex-row">
                 <aside className="order-2 flex flex-col gap-3 md:order-1 md:w-64 md:shrink-0 xl:w-72">
                     <div className="flex flex-col gap-3">
-                        <AdCarousel language={language} className="md:hidden"/>
                         <Card className="p-5 text-center">
                             <p className="retro-label mb-3">[ OPERATOR ]</p>
                             <Link href={languagePath(language)} className="group mx-auto block w-fit">
@@ -83,6 +82,7 @@ export default function Frame(props:FrameProps)
                             </p>
                             <p className="mt-3 border-t border-dashed border-[var(--border)] pt-3 text-sm leading-6 text-[var(--muted)]">{config.owner.brief}</p>
                         </Card>
+                        <AdCarousel language={language} ads={config.ads.left}/>
                         <Card className="p-4">
                             <p className="retro-label mb-3">[ LINKS ]</p>
                             <div className='grid grid-cols-4 gap-2'>
@@ -132,7 +132,7 @@ export default function Frame(props:FrameProps)
                 </div>
                 <aside className="order-3 flex flex-col gap-3 md:w-64 md:shrink-0 xl:w-72">
                     <div className="flex flex-col gap-3">
-                    <AdCarousel language={language}/>
+                    <AdCarousel language={language} ads={config.ads.right}/>
                     {
                         props.articles && 
                         <Card className="p-4">

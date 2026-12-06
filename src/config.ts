@@ -62,6 +62,12 @@ export interface AdItem {
     url: string;
 }
 
+// 左右侧栏广告，未配置或为空的一侧不显示
+export interface AdGroup {
+    left?: AdItem[];
+    right?: AdItem[];
+}
+
 export interface LanguageConfig {
     code: Language;
     name: string;           // 语言的原生名称
@@ -79,7 +85,7 @@ export interface LanguageConfig {
         brief: string;
     };
     links: LinkItem[];
-    ads: AdItem[];
+    ads: AdGroup;
     ui: LanguageUi;
 }
 

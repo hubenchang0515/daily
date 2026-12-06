@@ -59,16 +59,28 @@ export const ZH_CONFIG: LanguageConfig = {
             url: 'https://pdf-shelf.pages.dev/',
         },
     ],
-    ads: [
-        {
-            image: '/ads/tx_240_400.png',
-            url: 'https://curl.qcloud.com/XQ2YFLc8',
-        },
-        {
-            image: '/ads/ali_240_400.png',
-            url: 'https://www.aliyun.com/minisite/goods?userCode=gtmsv57a',
-        },
-    ],
+    ads: {
+        left: [
+            {
+                image: '/ads/wx_240_400.png',
+                url: 'https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MjM5MTQ1NTgyMg==&action=getalbum&album_id=4760257420277465101#wechat_redirect',
+            },
+            {
+                image: '/ads/xhs_240_400.png',
+                url: 'https://xhslink.cn/o/95lnUMaTAge',
+            },
+        ],
+        right: [
+            {
+                image: '/ads/tx_240_400.png',
+                url: 'https://curl.qcloud.com/XQ2YFLc8',
+            },
+            {
+                image: '/ads/ali_240_400.png',
+                url: 'https://www.aliyun.com/minisite/goods?userCode=gtmsv57a',
+            },
+        ],
+    },
     ui: {
         latest: '最新文章',
         latestPage: (page) => `最新文章 - 第 ${page} 页`,

@@ -1,6 +1,6 @@
 "use client";
 
-import { DEFAULT_LANGUAGE, LANGUAGE_CONFIG, Language, SITE_CONFIG } from "@/config";
+import { AdItem, DEFAULT_LANGUAGE, LANGUAGE_CONFIG, Language, SITE_CONFIG } from "@/config";
 import { useEffect, useState, type TransitionEvent } from "react";
 import Card from "./Card";
 
@@ -8,12 +8,13 @@ const ROTATE_INTERVAL = 10000;
 
 export interface AdCarouselProps {
     language?: Language;
+    ads?: AdItem[];
     className?: string;
 }
 
 export default function AdCarousel(props: AdCarouselProps) {
     const config = LANGUAGE_CONFIG[props.language ?? DEFAULT_LANGUAGE];
-    const ads = config.ads;
+    const ads = props.ads ?? [];
     const [position, setPosition] = useState(0);
     const [paused, setPaused] = useState(false);
     const [jumping, setJumping] = useState(false);
