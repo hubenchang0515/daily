@@ -132,12 +132,13 @@ npm run deploy:gh
 ## 文章目录
 
 <!-- ARTICLES:BEGIN -->
-共 117 篇（中文 114 篇，English 3 篇）。
+共 118 篇（中文 115 篇，English 3 篇）。
 
 ### 中文
 
-#### linux（24）
+#### linux（25）
 
+- 2026-12-06 [权限看着没问题，文件却改不了：查查 lsattr](https://daily.xplanc.org/zh/linux/权限看着没问题，文件却改不了：查查-lsattr.md)
 - 2026-11-30 [命令装好了，shell 却在跑旧的那份](https://daily.xplanc.org/zh/linux/命令装好了，shell-却在跑旧的那份.md)
 - 2026-11-28 [sudo 之后，环境变量怎么没了](https://daily.xplanc.org/zh/linux/sudo-之后，环境变量怎么没了.md)
 - 2026-11-24 [文件名只是一张标签：Linux 为什么不会“文件占用”](https://daily.xplanc.org/zh/linux/文件名只是一张标签：Linux-为什么不会“文件占用”.md)
