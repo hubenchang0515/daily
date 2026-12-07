@@ -132,12 +132,13 @@ npm run deploy:gh
 ## 文章目录
 
 <!-- ARTICLES:BEGIN -->
-共 119 篇（中文 116 篇，English 3 篇）。
+共 120 篇（中文 117 篇，English 3 篇）。
 
 ### 中文
 
-#### linux（25）
+#### linux（26）
 
+- 2026-12-07 [小包能通，大包不通：一次 MTU 黑洞排查](https://daily.xplanc.org/zh/linux/小包能通，大包不通：一次-MTU-黑洞排查.md)
 - 2026-12-06 [权限看着没问题，文件却改不了：查查 lsattr](https://daily.xplanc.org/zh/linux/权限看着没问题，文件却改不了：查查-lsattr.md)
 - 2026-11-30 [命令装好了，shell 却在跑旧的那份](https://daily.xplanc.org/zh/linux/命令装好了，shell-却在跑旧的那份.md)
 - 2026-11-28 [sudo 之后，环境变量怎么没了](https://daily.xplanc.org/zh/linux/sudo-之后，环境变量怎么没了.md)
