@@ -132,7 +132,7 @@ npm run deploy:gh
 ## 文章目录
 
 <!-- ARTICLES:BEGIN -->
-共 122 篇（中文 119 篇，English 3 篇）。
+共 123 篇（中文 120 篇，English 3 篇）。
 
 ### 中文
 
@@ -272,8 +272,9 @@ npm run deploy:gh
 - 2026-11-22 [setTimeout(fn, 0) 从来不是立即执行：读懂事件循环](https://daily.xplanc.org/zh/js/setTimeout%28fn,-0%29-从来不是立即执行：读懂事件循环.md)
 - 2026-11-22 [structuredClone 复制不了什么](https://daily.xplanc.org/zh/js/structuredClone-复制不了什么.md)
 
-#### sql（4）
+#### sql（5）
 
+- 2026-12-08 [等号两边类型不对，索引就当没看见](https://daily.xplanc.org/zh/sql/等号两边类型不对，索引就当没看见.md)
 - 2026-12-01 [翻页翻到第 10000 页，数据库在忙什么](https://daily.xplanc.org/zh/sql/翻页翻到第-10000-页，数据库在忙什么.md)
 - 2026-11-24 [SQL 的执行顺序：SELECT 其实最后才跑](https://daily.xplanc.org/zh/sql/SQL-的执行顺序：SELECT-其实最后才跑.md)
 - 2026-11-22 [NULL 的三值逻辑：查不到、排不掉、算不准](https://daily.xplanc.org/zh/sql/NULL-的三值逻辑：查不到、排不掉、算不准.md)
