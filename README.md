@@ -132,7 +132,7 @@ npm run deploy:gh
 ## 文章目录
 
 <!-- ARTICLES:BEGIN -->
-共 124 篇（中文 121 篇，English 3 篇）。
+共 125 篇（中文 122 篇，English 3 篇）。
 
 ### 中文
 
@@ -265,8 +265,9 @@ npm run deploy:gh
 - 2026-11-22 [Qt 链接报 vtable 未定义，问题常常不在你的代码里](https://daily.xplanc.org/zh/qt/Qt-链接报-vtable-未定义，问题常常不在你的代码里.md)
 - 2026-11-22 [Qt 信号槽：槽函数到底在哪个线程执行](https://daily.xplanc.org/zh/qt/Qt-信号槽：槽函数到底在哪个线程执行.md)
 
-#### js（5）
+#### js（6）
 
+- 2026-12-09 [用普通对象当字典，迟晚会踩的三个坑](https://daily.xplanc.org/zh/js/用普通对象当字典，迟晚会踩的三个坑.md)
 - 2026-12-02 [JSON.stringify 悄悄丢掉的字段](https://daily.xplanc.org/zh/js/JSON.stringify-悄悄丢掉的字段.md)
 - 2026-11-25 [给异步操作装一个取消键：AbortController](https://daily.xplanc.org/zh/js/给异步操作装一个取消键：AbortController.md)
 - 2026-11-22 [ESM 循环依赖：为什么 import 进来的是 undefined](https://daily.xplanc.org/zh/js/ESM-循环依赖：为什么-import-进来的是-undefined.md)
