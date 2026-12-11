@@ -132,7 +132,7 @@ npm run deploy:gh
 ## 文章目录
 
 <!-- ARTICLES:BEGIN -->
-共 128 篇（中文 125 篇，English 3 篇）。
+共 129 篇（中文 126 篇，English 3 篇）。
 
 ### 中文
 
@@ -284,18 +284,19 @@ npm run deploy:gh
 - 2026-11-22 [NULL 的三值逻辑：查不到、排不掉、算不准](https://daily.xplanc.org/zh/sql/NULL-的三值逻辑：查不到、排不掉、算不准.md)
 - 2026-11-22 [SQL 实战：LEFT JOIN 之后，行数为什么变多了](https://daily.xplanc.org/zh/sql/SQL-实战：LEFT-JOIN-之后，行数为什么变多了.md)
 
+#### kotlin（4）
+
+- 2026-12-11 [第一次访问才计算：拆开 Kotlin 的 lazy 委托](https://daily.xplanc.org/zh/kotlin/第一次访问才计算：拆开-Kotlin-的-lazy-委托.md)
+- 2026-12-04 [Kotlin Sequence：同一条链，遍历两次为何不同](https://daily.xplanc.org/zh/kotlin/Kotlin-Sequence：同一条链，遍历两次为何不同.md)
+- 2026-11-27 [Kotlin 协程：被 catch 吞掉的取消](https://daily.xplanc.org/zh/kotlin/Kotlin-协程：被-catch-吞掉的取消.md)
+- 2026-11-22 [Kotlin 扩展函数：写在类外面的方法，运行时去哪了](https://daily.xplanc.org/zh/kotlin/Kotlin-扩展函数：写在类外面的方法，运行时去哪了.md)
+
 #### zig（4）
 
 - 2026-12-10 [Zig 切片入门：长度、越界和它到底借走了什么](https://daily.xplanc.org/zh/zig/Zig-切片入门：长度、越界和它到底借走了什么.md)
 - 2026-12-03 [Zig 的错误只是一张标签：怎么把上下文带回来](https://daily.xplanc.org/zh/zig/Zig-的错误只是一张标签：怎么把上下文带回来.md)
 - 2026-11-26 [errdefer：把清理代码钉在错误路径上](https://daily.xplanc.org/zh/zig/errdefer：把清理代码钉在错误路径上.md)
 - 2026-11-22 [Zig 没有隐藏的 malloc](https://daily.xplanc.org/zh/zig/Zig-没有隐藏的-malloc.md)
-
-#### kotlin（3）
-
-- 2026-12-04 [Kotlin Sequence：同一条链，遍历两次为何不同](https://daily.xplanc.org/zh/kotlin/Kotlin-Sequence：同一条链，遍历两次为何不同.md)
-- 2026-11-27 [Kotlin 协程：被 catch 吞掉的取消](https://daily.xplanc.org/zh/kotlin/Kotlin-协程：被-catch-吞掉的取消.md)
-- 2026-11-22 [Kotlin 扩展函数：写在类外面的方法，运行时去哪了](https://daily.xplanc.org/zh/kotlin/Kotlin-扩展函数：写在类外面的方法，运行时去哪了.md)
 
 #### java（2）
 
