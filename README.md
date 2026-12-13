@@ -132,7 +132,7 @@ npm run deploy:gh
 ## 文章目录
 
 <!-- ARTICLES:BEGIN -->
-共 131 篇（中文 128 篇，English 3 篇）。
+共 132 篇（中文 129 篇，English 3 篇）。
 
 ### 中文
 
@@ -239,6 +239,17 @@ npm run deploy:gh
 - 2026-11-22 [Rust 的整数溢出：debug 会崩，release 为什么不会](https://daily.xplanc.org/zh/rust/Rust-的整数溢出：debug-会崩，release-为什么不会.md)
 - 2026-11-22 [Rust 智能指针实战：Rc、RefCell 与循环引用](https://daily.xplanc.org/zh/rust/Rust-智能指针实战：Rc、RefCell-与循环引用.md)
 
+#### pwsh（8）
+
+- 2026-12-13 [函数里改了变量，外面为什么没变](https://daily.xplanc.org/zh/pwsh/函数里改了变量，外面为什么没变.md)
+- 2026-12-06 [PowerShell 的 -eq，为什么有时返回的不是布尔值](https://daily.xplanc.org/zh/pwsh/PowerShell-的--eq，为什么有时返回的不是布尔值.md)
+- 2026-11-29 [管道里的 break，为什么整个脚本都停了](https://daily.xplanc.org/zh/pwsh/管道里的-break，为什么整个脚本都停了.md)
+- 2026-11-22 [别把 PowerShell 的三种遍历写法当成同义词](https://daily.xplanc.org/zh/pwsh/别把-PowerShell-的三种遍历写法当成同义词.md)
+- 2026-11-22 [别用字符串思维写 PowerShell 管道](https://daily.xplanc.org/zh/pwsh/别用字符串思维写-PowerShell-管道.md)
+- 2026-11-22 [ConvertTo-Json 默认只转两层，剩下的去哪了](https://daily.xplanc.org/zh/pwsh/ConvertTo-Json-默认只转两层，剩下的去哪了.md)
+- 2026-11-22 [PowerShell 错误处理：try/catch 为什么抓不住你的错误](https://daily.xplanc.org/zh/pwsh/catch-为什么抓不住你的错误.md)
+- 2026-11-22 [PowerShell 没有“返回数组”这回事](https://daily.xplanc.org/zh/pwsh/PowerShell-没有“返回数组”这回事.md)
+
 #### 每周报告（7）
 
 - 2026-12-06 [本周实验：用 WireGuard 把两台机器连成一张内网](https://daily.xplanc.org/zh/每周报告/本周实验：用-WireGuard-把两台机器连成一张内网.md)
@@ -248,16 +259,6 @@ npm run deploy:gh
 - 2026-11-22 [本周清单：让终端活得久一点](https://daily.xplanc.org/zh/每周报告/本周清单：让终端活得久一点.md)
 - 2026-11-22 [本周实验：备份只有恢复过才算数](https://daily.xplanc.org/zh/每周报告/本周实验：备份只有恢复过才算数.md)
 - 2026-11-22 [本周折腾：监控装好了，告警却没响](https://daily.xplanc.org/zh/每周报告/本周折腾：监控装好了，告警却没响.md)
-
-#### pwsh（7）
-
-- 2026-12-06 [PowerShell 的 -eq，为什么有时返回的不是布尔值](https://daily.xplanc.org/zh/pwsh/PowerShell-的--eq，为什么有时返回的不是布尔值.md)
-- 2026-11-29 [管道里的 break，为什么整个脚本都停了](https://daily.xplanc.org/zh/pwsh/管道里的-break，为什么整个脚本都停了.md)
-- 2026-11-22 [别把 PowerShell 的三种遍历写法当成同义词](https://daily.xplanc.org/zh/pwsh/别把-PowerShell-的三种遍历写法当成同义词.md)
-- 2026-11-22 [别用字符串思维写 PowerShell 管道](https://daily.xplanc.org/zh/pwsh/别用字符串思维写-PowerShell-管道.md)
-- 2026-11-22 [ConvertTo-Json 默认只转两层，剩下的去哪了](https://daily.xplanc.org/zh/pwsh/ConvertTo-Json-默认只转两层，剩下的去哪了.md)
-- 2026-11-22 [PowerShell 错误处理：try/catch 为什么抓不住你的错误](https://daily.xplanc.org/zh/pwsh/catch-为什么抓不住你的错误.md)
-- 2026-11-22 [PowerShell 没有“返回数组”这回事](https://daily.xplanc.org/zh/pwsh/PowerShell-没有“返回数组”这回事.md)
 
 #### qt（7）
 
