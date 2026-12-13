@@ -21,6 +21,7 @@ npm run gen -- <分类> [主题] [-l zh|en] [-m 模型] [-s slug] [--dry-run] [-
                            # 生成文章（默认中文）；结束后自动执行 npm run index
 npm run index              # 重新生成 README 文章目录（包含所有语言）
 npm run index -- -c        # 只检查目录是否最新（过期时退出码非 0）
+npm run reset              # 清空内置文章与个人配置（fork 后使用，保留示例文章）
 
 npm run lint               # ESLint（flat config）
 npx tsc --noEmit           # 类型检查
@@ -41,6 +42,7 @@ npm run deploy:gh          # 部署到 GitHub Pages（gh-pages）
 daily-document/document/<语言>/<分类>/<文章>.md   # 全部文章（仓库内目录，不是 submodule）
 scripts/generate-article.ts                      # AI 生成文章（唯一的写入入口）
 scripts/generate-readme-index.ts                 # README 文章目录（按语言分组）
+scripts/reset.ts                                 # 清空文章与个人配置，供 fork 后重置站点
 scripts/fetch-primers-sitemap.ts                 # Primers 外链数据
 scripts/pipeline.sh                              # 定时发布流水线
 src/app/page.tsx                                 # 按浏览器语言跳转，无法识别时显示语言选择
@@ -125,6 +127,7 @@ src/config-en.ts                                 # 英文语言配置（标题�
 
 - 修改 `scripts/generate-article.ts` 时：文章模板（原文链接、相关文章、AI 声明）只能在该脚本里维护，不要在别处重复实现。
 - README 的文章目录位于 `<!-- ARTICLES:BEGIN -->` 与 `<!-- ARTICLES:END -->` 之间，由 `npm run index` 生成，不要手改。
+- `npm run reset` 供 fork 后清空内置文章与个人配置；新增个人配置项（域名、站长、友链、广告、评论等）时同步更新 `scripts/reset.ts`，并保证重置后的站点仍能 `npm run build`（会保留两篇示例文章，静态导出需要至少一个分页页面）。
 - 提交前建议执行：
 
   ```bash

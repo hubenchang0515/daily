@@ -102,6 +102,13 @@ export const SITE_CONFIG = {
     home: 'https://xplanc.org/',        // 根域名主页，页头与页脚会链接到此处
     basePath: '',                       // 配置为基础路径，例如 /daily
     repo: 'https://github.com/hubenchang0515/daily',
+    // Giscus 评论，repo 留空时不显示评论区
+    giscus: {
+        repo: 'hubenchang0515/comments',
+        repoId: 'R_kgDOQCfF2Q',
+        category: 'Announcements',
+        categoryId: 'DIC_kwDOQCfF2c4CwpFg',
+    },
     // Open Graph / Twitter 分享图，位于 public 目录下
     ogImage: '/avatar.png',
     ogImageWidth: 1254,

@@ -1,7 +1,7 @@
 "use client";
 import Giscus from '@giscus/react';
 import { useEffect, useState } from 'react';
-import { DEFAULT_LANGUAGE, LANGUAGE_CONFIG, Language } from '@/config';
+import { DEFAULT_LANGUAGE, LANGUAGE_CONFIG, Language, SITE_CONFIG } from '@/config';
 import Card from './Card';
 
 type Theme = 'light' | 'dark';
@@ -28,6 +28,12 @@ export default function Discussion(props: DiscussionProps) {
         return () => observer.disconnect();
     }, []);
 
+    // 未配置 Giscus 仓库时不显示评论区
+    const giscus = SITE_CONFIG.giscus;
+    if (!giscus.repo) {
+        return null;
+    }
+
     return (
         <Card className="p-0">
             <div className="flex items-center gap-2 border-b-2 border-[var(--border)] bg-[var(--panel-2)] px-4 py-2">
@@ -37,10 +43,10 @@ export default function Discussion(props: DiscussionProps) {
             <div className="p-4">
                 <Giscus
                     id="comments"
-                    repo="hubenchang0515/comments"
-                    repoId="R_kgDOQCfF2Q"
-                    category="Announcements"
-                    categoryId="DIC_kwDOQCfF2c4CwpFg"
+                    repo={giscus.repo as `${string}/${string}`}
+                    repoId={giscus.repoId}
+                    category={giscus.category}
+                    categoryId={giscus.categoryId}
                     mapping="url"
                     term="Welcome to @giscus/react component!"
                     reactionsEnabled="1"

@@ -15,7 +15,7 @@ const DATE_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
 
 const USAGE = `用法: npm run index [选项]
 
-按语言和分类在 README.md 末尾生成文章目录。
+按语言在 README.md 末尾生成文章目录（不按分类分组）。
 
 选项:
   -c, --check    只检查目录是否为最新，不写入文件（过期时以非零码退出）
@@ -25,11 +25,6 @@ interface Article {
     title: string;
     url: string;
     date: string;
-}
-
-interface Category {
-    name: string;
-    articles: Article[];
 }
 
 // 读取 Git 历史中每个文件的首次提交日期（格式为 YYYY-MM-DD）
@@ -101,7 +96,7 @@ function formatDate(date: Date): string {
     return `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())}`;
 }
 
-async function collect(language: Language): Promise<Category[]> {
+async function collect(language: Language): Promise<Article[]> {
     const dates = await creationDates(path.join(process.cwd(), DOCUMENT_CONFIG.root), language);
     const documentDir = path.join(process.cwd(), DOCUMENT_CONFIG.root, 'document', language);
     let entries;
@@ -114,7 +109,7 @@ async function collect(language: Language): Promise<Category[]> {
         throw err;
     }
 
-    const categories: Category[] = [];
+    const articles: Article[] = [];
     const locale = LANGUAGE_CONFIG[language].dateLocale;
 
     for (const entry of entries.filter((item) => item.isDirectory())) {
@@ -122,7 +117,6 @@ async function collect(language: Language): Promise<Category[]> {
         const files = (await fs.readdir(directory, { withFileTypes: true }))
             .filter((file) => !file.isDirectory() && file.name.toLowerCase().endsWith('.md'));
 
-        const articles: Article[] = [];
         for (const file of files) {
             const filePath = path.join(directory, file.name);
             let text = '';
@@ -140,37 +134,32 @@ async function collect(language: Language): Promise<Category[]> {
                 date: dates.get(`${entry.name}/${file.name}`) ?? formatDate(modified),
             });
         }
-
-        articles.sort((x, y) => y.date.localeCompare(x.date) || x.title.localeCompare(y.title, locale));
-        if (articles.length > 0) {
-            categories.push({ name: entry.name, articles });
-        }
     }
 
-    // 与站点分类列表保持一致：文章多的分类在前
-    return categories.sort((x, y) => y.articles.length - x.articles.length || x.name.localeCompare(y.name, locale));
+    // 目录不按分类分组，全部文章按时间倒序排列
+    return articles.sort((x, y) => y.date.localeCompare(x.date) || x.title.localeCompare(y.title, locale));
 }
 
-function buildSection(grouped: Record<Language, Category[]>): string {
-    const counts = LANGUAGES.map((language) => grouped[language]);
-    const total = counts.reduce((sum, categories) => sum + categories.reduce((count, category) => count + category.articles.length, 0), 0);
+function buildSection(grouped: Record<Language, Article[]>): string {
+    const total = LANGUAGES.reduce((sum, language) => sum + grouped[language].length, 0);
+    if (total === 0) {
+        return '还没有文章。';
+    }
+
     const summary = LANGUAGES
-        .map((language) => `${LANGUAGE_CONFIG[language].name} ${grouped[language].reduce((sum, category) => sum + category.articles.length, 0)} 篇`)
+        .map((language) => `${LANGUAGE_CONFIG[language].name} ${grouped[language].length} 篇`)
         .join('，');
     const lines = [`共 ${total} 篇（${summary}）。`];
 
     for (const language of LANGUAGES) {
-        const categories = grouped[language];
-        if (categories.length === 0) {
+        const articles = grouped[language];
+        if (articles.length === 0) {
             continue;
         }
 
-        lines.push('', `### ${LANGUAGE_CONFIG[language].name}`);
-        for (const category of categories) {
-            lines.push('', `#### ${category.name}（${category.articles.length}）`, '');
-            for (const article of category.articles) {
-                lines.push(`- ${article.date} [${escapeLinkText(article.title)}](${article.url})`);
-            }
+        lines.push('', `### ${LANGUAGE_CONFIG[language].name}`, '');
+        for (const article of articles) {
+            lines.push(`- ${article.date} [${escapeLinkText(article.title)}](${article.url})`);
         }
     }
 
@@ -207,12 +196,11 @@ async function main(): Promise<void> {
     }
 
     const readme = await fs.readFile(README_FILE, 'utf8');
-    const grouped = {} as Record<Language, Category[]>;
+    const grouped = {} as Record<Language, Article[]>;
     for (const language of LANGUAGES) {
         grouped[language] = await collect(language);
     }
-    const section = buildSection(grouped);
-    const updated = merge(readme, section);
+    const updated = merge(readme, buildSection(grouped));
 
     if (updated === readme) {
         console.log('README 文章目录已是最新');

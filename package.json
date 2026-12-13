@@ -11,6 +11,7 @@
     "gen": "tsx scripts/generate-article.ts",
     "postgen": "npm run index",
     "index": "tsx scripts/generate-readme-index.ts",
+    "reset": "tsx scripts/reset.ts",
     "start": "next start",
     "lint": "eslint",
     "deploy": "npm run deploy:cf",

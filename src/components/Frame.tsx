@@ -21,6 +21,15 @@ function formatDate(date: Date, language: Language): string {
     return new Intl.DateTimeFormat(LANGUAGE_CONFIG[language].dateLocale, { month: '2-digit', day: '2-digit' }).format(date);
 }
 
+// 页脚的根域名主页显示为域名本身
+function hostLabel(url: string): string {
+    try {
+        return new URL(url).hostname;
+    } catch {
+        return url;
+    }
+}
+
 export default function Frame(props:FrameProps)
 {
     const language = props.language ?? DEFAULT_LANGUAGE;
@@ -77,31 +86,40 @@ export default function Frame(props:FrameProps)
                                 </span>
                             </Link>
                             <h2 className="mt-4 text-xl font-bold tracking-[0.12em] text-[var(--fg)]"><Link href={languagePath(language)}>{config.owner.name}</Link></h2>
-                            <p className="mt-1 text-xs tracking-[0.12em] text-[var(--muted)]">
-                                <Link href={OWNER_CONFIG.github} title={OWNER_CONFIG.github}>@{OWNER_CONFIG.username}</Link>
-                            </p>
-                            <p className="mt-3 border-t border-dashed border-[var(--border)] pt-3 text-sm leading-6 text-[var(--muted)]">{config.owner.brief}</p>
+                            {
+                                OWNER_CONFIG.username &&
+                                <p className="mt-1 text-xs tracking-[0.12em] text-[var(--muted)]">
+                                    <Link href={OWNER_CONFIG.github} title={OWNER_CONFIG.github}>@{OWNER_CONFIG.username}</Link>
+                                </p>
+                            }
+                            {
+                                config.owner.brief &&
+                                <p className="mt-3 border-t border-dashed border-[var(--border)] pt-3 text-sm leading-6 text-[var(--muted)]">{config.owner.brief}</p>
+                            }
                         </Card>
                         <AdCarousel language={language} ads={config.ads.left}/>
-                        <Card className="p-4">
-                            <p className="retro-label mb-3">[ LINKS ]</p>
-                            <div className='grid grid-cols-4 gap-2'>
-                                {
-                                    config.links.map((item, i) => {
-                                        return (
-                                            <Link
-                                                key={i}
-                                                href={item.url}
-                                                title={item.title}
-                                                className="retro-button flex items-center justify-center p-2"
-                                            >
-                                                <img src={item.icon} alt={item.title} width={32} height={32} className="h-8 w-8" />
-                                            </Link>
-                                        )
-                                    })
-                                }
-                            </div>
-                        </Card>
+                        {
+                            config.links.length > 0 &&
+                            <Card className="p-4">
+                                <p className="retro-label mb-3">[ LINKS ]</p>
+                                <div className='grid grid-cols-4 gap-2'>
+                                    {
+                                        config.links.map((item, i) => {
+                                            return (
+                                                <Link
+                                                    key={i}
+                                                    href={item.url}
+                                                    title={item.title}
+                                                    className="retro-button flex items-center justify-center p-2"
+                                                >
+                                                    <img src={item.icon} alt={item.title} width={32} height={32} className="h-8 w-8" />
+                                                </Link>
+                                            )
+                                        })
+                                    }
+                                </div>
+                            </Card>
+                        }
                         {
                             props.categories && 
                             <Card className="p-4">
@@ -166,7 +184,7 @@ export default function Frame(props:FrameProps)
             <footer className="mx-auto w-full max-w-[1500px] px-4 pb-6 pt-1 text-center text-[10px] tracking-[0.18em] text-[var(--muted)]">
                 © {new Date().getFullYear()} {config.owner.name} · {config.brand}
                 <span className="mx-1">·</span>
-                <Link href={SITE_CONFIG.home} title={SITE_CONFIG.home}>xplanc.org</Link>
+                <Link href={SITE_CONFIG.home} title={SITE_CONFIG.home}>{hostLabel(SITE_CONFIG.home)}</Link>
                 <span className="blink ml-1 text-[var(--accent)]">_</span>
             </footer>
         </div>
