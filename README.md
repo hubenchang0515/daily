@@ -152,10 +152,11 @@ npm run deploy:gh
 ## 文章目录
 
 <!-- ARTICLES:BEGIN -->
-共 133 篇（中文 130 篇，English 3 篇）。
+共 134 篇（中文 131 篇，English 3 篇）。
 
 ### 中文
 
+- 2026-12-14 [设了 LD_LIBRARY_PATH，程序为什么还是找不到库](https://daily.xplanc.org/zh/linux/设了-LD_LIBRARY_PATH，程序为什么还是找不到库.md)
 - 2026-12-13 [本周替换：crontab 退休，systemd timer 上岗](https://daily.xplanc.org/zh/每周报告/本周替换：crontab-退休，systemd-timer-上岗.md)
 - 2026-12-13 [函数里改了变量，外面为什么没变](https://daily.xplanc.org/zh/pwsh/函数里改了变量，外面为什么没变.md)
 - 2026-12-12 [“就改一行”的生长史](https://daily.xplanc.org/zh/编程笑话/“就改一行”的生长史.md)
