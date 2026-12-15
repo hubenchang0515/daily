@@ -152,10 +152,11 @@ npm run deploy:gh
 ## 文章目录
 
 <!-- ARTICLES:BEGIN -->
-共 135 篇（中文 132 篇，English 3 篇）。
+共 136 篇（中文 133 篇，English 3 篇）。
 
 ### 中文
 
+- 2026-12-15 [Python 的 GIL：多线程为什么跑不满一个核](https://daily.xplanc.org/zh/python/Python-的-GIL：多线程为什么跑不满一个核.md)
 - 2026-12-14 [设了 LD_LIBRARY_PATH，程序为什么还是找不到库](https://daily.xplanc.org/zh/linux/设了-LD_LIBRARY_PATH，程序为什么还是找不到库.md)
 - 2026-12-14 [Qt 事件循环：界面卡住时，程序在干什么](https://daily.xplanc.org/zh/qt/Qt-事件循环：界面卡住时，程序在干什么.md)
 - 2026-12-13 [本周替换：crontab 退休，systemd timer 上岗](https://daily.xplanc.org/zh/每周报告/本周替换：crontab-退休，systemd-timer-上岗.md)
