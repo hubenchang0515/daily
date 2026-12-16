@@ -152,10 +152,11 @@ npm run deploy:gh
 ## 文章目录
 
 <!-- ARTICLES:BEGIN -->
-共 137 篇（中文 134 篇，English 3 篇）。
+共 138 篇（中文 135 篇，English 3 篇）。
 
 ### 中文
 
+- 2026-12-16 [藏起来的元素，为什么还能被 Tab 选中](https://daily.xplanc.org/zh/html/藏起来的元素，为什么还能被-Tab-选中.md)
 - 2026-12-15 [联合索引建好了，为什么只用上了第一列](https://daily.xplanc.org/zh/sql/联合索引建好了，为什么只用上了第一列.md)
 - 2026-12-15 [Python 的 GIL：多线程为什么跑不满一个核](https://daily.xplanc.org/zh/python/Python-的-GIL：多线程为什么跑不满一个核.md)
 - 2026-12-14 [设了 LD_LIBRARY_PATH，程序为什么还是找不到库](https://daily.xplanc.org/zh/linux/设了-LD_LIBRARY_PATH，程序为什么还是找不到库.md)
