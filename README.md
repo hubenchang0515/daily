@@ -152,10 +152,11 @@ npm run deploy:gh
 ## 文章目录
 
 <!-- ARTICLES:BEGIN -->
-共 139 篇（中文 136 篇，English 3 篇）。
+共 140 篇（中文 137 篇，English 3 篇）。
 
 ### 中文
 
+- 2026-12-17 [C++ 的 vector 扩容：写了移动构造，为什么还在拷贝](https://daily.xplanc.org/zh/cpp/C++-的-vector-扩容：写了移动构造，为什么还在拷贝.md)
 - 2026-12-16 [藏起来的元素，为什么还能被 Tab 选中](https://daily.xplanc.org/zh/html/藏起来的元素，为什么还能被-Tab-选中.md)
 - 2026-12-16 [数组里的空位，不是 undefined](https://daily.xplanc.org/zh/js/数组里的空位，不是-undefined.md)
 - 2026-12-15 [联合索引建好了，为什么只用上了第一列](https://daily.xplanc.org/zh/sql/联合索引建好了，为什么只用上了第一列.md)
