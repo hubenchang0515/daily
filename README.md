@@ -152,11 +152,12 @@ npm run deploy:gh
 ## 文章目录
 
 <!-- ARTICLES:BEGIN -->
-共 142 篇（中文 139 篇，English 3 篇）。
+共 143 篇（中文 140 篇，English 3 篇）。
 
 ### 中文
 
 - 2026-12-18 [Go 的 Mutex：复制之后，它就不再是那把锁](https://daily.xplanc.org/zh/go/Go-的-Mutex：复制之后，它就不再是那把锁.md)
+- 2026-12-18 [Kotlin 的 inline：lambda 里的 return 为什么能跳出去](https://daily.xplanc.org/zh/kotlin/Kotlin-的-inline：lambda-里的-return-为什么能跳出去.md)
 - 2026-12-17 [C++ 的 vector 扩容：写了移动构造，为什么还在拷贝](https://daily.xplanc.org/zh/cpp/C++-的-vector-扩容：写了移动构造，为什么还在拷贝.md)
 - 2026-12-17 [Zig 的 union(enum)：把非法状态挡在类型之外](https://daily.xplanc.org/zh/zig/Zig-的-union%28enum%29：把非法状态挡在类型之外.md)
 - 2026-12-16 [藏起来的元素，为什么还能被 Tab 选中](https://daily.xplanc.org/zh/html/藏起来的元素，为什么还能被-Tab-选中.md)
