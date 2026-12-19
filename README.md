@@ -152,10 +152,11 @@ npm run deploy:gh
 ## 文章目录
 
 <!-- ARTICLES:BEGIN -->
-共 144 篇（中文 141 篇，English 3 篇）。
+共 145 篇（中文 142 篇，English 3 篇）。
 
 ### 中文
 
+- 2026-12-19 [注释的时态：代码都改了，话还留着](https://daily.xplanc.org/zh/编程笑话/注释的时态：代码都改了，话还留着.md)
 - 2026-12-19 [Rust 的迭代器不会自己跑：map 里的代码去哪了](https://daily.xplanc.org/zh/rust/Rust-的迭代器不会自己跑：map-里的代码去哪了.md)
 - 2026-12-18 [Go 的 Mutex：复制之后，它就不再是那把锁](https://daily.xplanc.org/zh/go/Go-的-Mutex：复制之后，它就不再是那把锁.md)
 - 2026-12-18 [Kotlin 的 inline：lambda 里的 return 为什么能跳出去](https://daily.xplanc.org/zh/kotlin/Kotlin-的-inline：lambda-里的-return-为什么能跳出去.md)
