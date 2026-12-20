@@ -152,10 +152,11 @@ npm run deploy:gh
 ## 文章目录
 
 <!-- ARTICLES:BEGIN -->
-共 146 篇（中文 143 篇，English 3 篇）。
+共 147 篇（中文 144 篇，English 3 篇）。
 
 ### 中文
 
+- 2026-12-20 [本周保养：给日志装一个自动修剪器](https://daily.xplanc.org/zh/每周报告/本周保养：给日志装一个自动修剪器.md)
 - 2026-12-20 [路径里的方括号，让 PowerShell 拿错了文件](https://daily.xplanc.org/zh/pwsh/路径里的方括号，让-PowerShell-拿错了文件.md)
 - 2026-12-19 [注释的时态：代码都改了，话还留着](https://daily.xplanc.org/zh/编程笑话/注释的时态：代码都改了，话还留着.md)
 - 2026-12-19 [Rust 的迭代器不会自己跑：map 里的代码去哪了](https://daily.xplanc.org/zh/rust/Rust-的迭代器不会自己跑：map-里的代码去哪了.md)
