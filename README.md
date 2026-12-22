@@ -152,10 +152,11 @@ npm run deploy:gh
 ## 文章目录
 
 <!-- ARTICLES:BEGIN -->
-共 150 篇（中文 147 篇，English 3 篇）。
+共 151 篇（中文 148 篇，English 3 篇）。
 
 ### 中文
 
+- 2026-12-22 [两个事务都没错，数据库为什么死锁了](https://daily.xplanc.org/zh/sql/两个事务都没错，数据库为什么死锁了.md)
 - 2026-12-22 [Python 的异常链：报错为什么只剩最后一句](https://daily.xplanc.org/zh/python/Python-的异常链：报错为什么只剩最后一句.md)
 - 2026-12-21 [cp 之后时间全变了：Linux 的三个文件时间戳](https://daily.xplanc.org/zh/linux/cp-之后时间全变了：Linux-的三个文件时间戳.md)
 - 2026-12-21 [Qt 的对象树：设了 parent，就不要再 delete 它](https://daily.xplanc.org/zh/qt/Qt-的对象树：设了-parent，就不要再-delete-它.md)
