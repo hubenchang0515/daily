@@ -152,10 +152,11 @@ npm run deploy:gh
 ## 文章目录
 
 <!-- ARTICLES:BEGIN -->
-共 153 篇（中文 150 篇，English 3 篇）。
+共 154 篇（中文 151 篇，English 3 篇）。
 
 ### 中文
 
+- 2026-12-24 [C++ 的 ODR：只重编一个 .cpp，为什么会读到错的数据](https://daily.xplanc.org/zh/cpp/C++-的-ODR：只重编一个-.cpp，为什么会读到错的数据.md)
 - 2026-12-23 [HTML 写错了不会报错，但浏览器会悄悄改结构](https://daily.xplanc.org/zh/html/HTML-写错了不会报错，但浏览器会悄悄改结构.md)
 - 2026-12-23 [JS 对象的属性顺序：数字键为什么总排在最前](https://daily.xplanc.org/zh/js/JS-对象的属性顺序：数字键为什么总排在最前.md)
 - 2026-12-22 [两个事务都没错，数据库为什么死锁了](https://daily.xplanc.org/zh/sql/两个事务都没错，数据库为什么死锁了.md)
