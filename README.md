@@ -152,10 +152,11 @@ npm run deploy:gh
 ## 文章目录
 
 <!-- ARTICLES:BEGIN -->
-共 157 篇（中文 154 篇，English 3 篇）。
+共 158 篇（中文 155 篇，English 3 篇）。
 
 ### 中文
 
+- 2026-12-26 [日志分级学：为什么线上只剩一句“出错了”](https://daily.xplanc.org/zh/编程笑话/日志分级学：为什么线上只剩一句“出错了”.md)
 - 2026-12-26 [dyn Trait 转不过去：Rust 对象安全的三条红线](https://daily.xplanc.org/zh/rust/dyn-Trait-转不过去：Rust-对象安全的三条红线.md)
 - 2026-12-25 [Go 的 context：取消是通知，不是终止](https://daily.xplanc.org/zh/go/Go-的-context：取消是通知，不是终止.md)
 - 2026-12-24 [C++ 的 ODR：只重编一个 .cpp，为什么会读到错的数据](https://daily.xplanc.org/zh/cpp/C++-的-ODR：只重编一个-.cpp，为什么会读到错的数据.md)
