@@ -152,10 +152,11 @@ npm run deploy:gh
 ## 文章目录
 
 <!-- ARTICLES:BEGIN -->
-共 159 篇（中文 156 篇，English 3 篇）。
+共 160 篇（中文 157 篇，English 3 篇）。
 
 ### 中文
 
+- 2026-12-27 [本周搭建：用 Caddy 给内网服务加上 HTTPS](https://daily.xplanc.org/zh/每周报告/本周搭建：用-Caddy-给内网服务加上-HTTPS.md)
 - 2026-12-27 [PowerShell 写出的文件，为什么一换程序就乱码](https://daily.xplanc.org/zh/pwsh/PowerShell-写出的文件，为什么一换程序就乱码.md)
 - 2026-12-26 [日志分级学：为什么线上只剩一句“出错了”](https://daily.xplanc.org/zh/编程笑话/日志分级学：为什么线上只剩一句“出错了”.md)
 - 2026-12-26 [dyn Trait 转不过去：Rust 对象安全的三条红线](https://daily.xplanc.org/zh/rust/dyn-Trait-转不过去：Rust-对象安全的三条红线.md)
