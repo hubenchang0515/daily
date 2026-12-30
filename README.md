@@ -152,10 +152,11 @@ npm run deploy:gh
 ## 文章目录
 
 <!-- ARTICLES:BEGIN -->
-共 164 篇（中文 161 篇，English 3 篇）。
+共 165 篇（中文 162 篇，English 3 篇）。
 
 ### 中文
 
+- 2026-12-30 [HTML 的 template：写进去了，为什么什么都没发生](https://daily.xplanc.org/zh/html/HTML-的-template：写进去了，为什么什么都没发生.md)
 - 2026-12-29 [同一个 abc，为什么等于 ABC：读懂 SQL 排序规则](https://daily.xplanc.org/zh/sql/同一个-abc，为什么等于-ABC：读懂-SQL-排序规则.md)
 - 2026-12-29 [Python 描述符：方法为什么能自动带上 self](https://daily.xplanc.org/zh/python/Python-描述符：方法为什么能自动带上-self.md)
 - 2026-12-28 [重定向到文件后，程序怎么像卡住了](https://daily.xplanc.org/zh/linux/重定向到文件后，程序怎么像卡住了.md)
