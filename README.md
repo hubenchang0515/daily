@@ -152,11 +152,12 @@ npm run deploy:gh
 ## 文章目录
 
 <!-- ARTICLES:BEGIN -->
-共 167 篇（中文 164 篇，English 3 篇）。
+共 168 篇（中文 165 篇，English 3 篇）。
 
 ### 中文
 
 - 2026-12-31 [C++ 的 std::function：lambda 被存去了哪里](https://daily.xplanc.org/zh/cpp/C++-的-std-function：lambda-被存去了哪里.md)
+- 2026-12-31 [Zig 的 free 为什么还要传长度：看懂 Allocator 这层接口](https://daily.xplanc.org/zh/zig/Zig-的-free-为什么还要传长度：看懂-Allocator-这层接口.md)
 - 2026-12-30 [带 g 的正则，为什么第二次 test 就失败了](https://daily.xplanc.org/zh/js/带-g-的正则，为什么第二次-test-就失败了.md)
 - 2026-12-30 [HTML 的 template：写进去了，为什么什么都没发生](https://daily.xplanc.org/zh/html/HTML-的-template：写进去了，为什么什么都没发生.md)
 - 2026-12-29 [同一个 abc，为什么等于 ABC：读懂 SQL 排序规则](https://daily.xplanc.org/zh/sql/同一个-abc，为什么等于-ABC：读懂-SQL-排序规则.md)
