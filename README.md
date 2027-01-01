@@ -152,10 +152,11 @@ npm run deploy:gh
 ## 文章目录
 
 <!-- ARTICLES:BEGIN -->
-共 168 篇（中文 165 篇，English 3 篇）。
+共 169 篇（中文 166 篇，English 3 篇）。
 
 ### 中文
 
+- 2027-01-01 [Go 的方法集：能调用，不代表实现了接口](https://daily.xplanc.org/zh/go/Go-的方法集：能调用，不代表实现了接口.md)
 - 2026-12-31 [C++ 的 std::function：lambda 被存去了哪里](https://daily.xplanc.org/zh/cpp/C++-的-std-function：lambda-被存去了哪里.md)
 - 2026-12-31 [Zig 的 free 为什么还要传长度：看懂 Allocator 这层接口](https://daily.xplanc.org/zh/zig/Zig-的-free-为什么还要传长度：看懂-Allocator-这层接口.md)
 - 2026-12-30 [带 g 的正则，为什么第二次 test 就失败了](https://daily.xplanc.org/zh/js/带-g-的正则，为什么第二次-test-就失败了.md)
