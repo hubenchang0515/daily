@@ -152,10 +152,11 @@ npm run deploy:gh
 ## 文章目录
 
 <!-- ARTICLES:BEGIN -->
-共 170 篇（中文 167 篇，English 3 篇）。
+共 171 篇（中文 168 篇，English 3 篇）。
 
 ### 中文
 
+- 2027-01-02 [别用 String 拼路径：Rust 的 Path 与 OsStr](https://daily.xplanc.org/zh/rust/别用-String-拼路径：Rust-的-Path-与-OsStr.md)
 - 2027-01-01 [Go 的方法集：能调用，不代表实现了接口](https://daily.xplanc.org/zh/go/Go-的方法集：能调用，不代表实现了接口.md)
 - 2027-01-01 [Kotlin 的只读集合，拦不住一次强转](https://daily.xplanc.org/zh/kotlin/Kotlin-的只读集合，拦不住一次强转.md)
 - 2026-12-31 [C++ 的 std::function：lambda 被存去了哪里](https://daily.xplanc.org/zh/cpp/C++-的-std-function：lambda-被存去了哪里.md)
